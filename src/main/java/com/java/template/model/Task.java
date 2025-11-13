@@ -3,9 +3,19 @@ package com.java.template.model;
 import java.util.Date;
 
 public class Task {
+    String id;
     String name;
     String comment;
     Date scheduledDate;
+
+
+    public String getId() {
+        return id;
+    }
+
+    public void setId(String id) {
+        this.id = id;
+    }
 
     public String getName() {
         return name;
