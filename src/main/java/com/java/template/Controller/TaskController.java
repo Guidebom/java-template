@@ -2,6 +2,7 @@ package com.java.template.Controller;
 
 import org.springframework.web.bind.annotation.*;
 
+@RestController
 @RequestMapping("/task")
 public class TaskController {
 
