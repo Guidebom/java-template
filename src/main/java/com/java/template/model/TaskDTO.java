@@ -14,9 +14,8 @@ public class TaskDTO {
         this.task = task;
     }
 
-    public TaskDTO(String id, String name, String comment, Date scheduledDate) {
+    public TaskDTO(String name, String comment, Date scheduledDate) {
         this.task = new Task();
-        this.task.setId(id);
         this.task.setName(name);
         this.task.setComment(comment);
         this.task.setScheduledDate(scheduledDate);
